@@ -8,3 +8,4 @@
 *.pem
 *.key
 *.log
+.tsa_certs/

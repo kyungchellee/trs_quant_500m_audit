@@ -1,12 +1,12 @@
 {
-  "generated_at_utc": "2026-12-21T11:44:43Z",
+  "generated_at_utc": "2026-12-21T11:55:14Z",
   "experiment": {
     "start_date_kst": "2026-12-09",
-    "latest_date_kst": "2026-12-18",
-    "day_number": 10,
+    "latest_date_kst": "2026-12-21",
+    "day_number": 13,
     "target_days": 730,
-    "notarization_count": 1,
-    "observed_trading_days": 1,
+    "notarization_count": 2,
+    "observed_trading_days": 2,
     "initial_capital_krw": 500000000
   },
   "identity_theses": [
@@ -15,15 +15,15 @@
     "③ SHA-256 해시 체인 + RFC 3161 공인 타임스탬프로 사후 수익률 조작 원천 봉쇄"
   ],
   "latest": {
-    "date_kst": "2026-12-18",
+    "date_kst": "2026-12-21",
     "model_version": "v12.2_fix",
-    "total_equity_krw": 500227185,
-    "cash_krw": 500227185,
+    "total_equity_krw": 500259649,
+    "cash_krw": 500259649,
     "cash_ratio_pct": 100.0,
     "daily_return_pct": 0.006,
-    "cum_return_pct": 0.0454,
+    "cum_return_pct": 0.0519,
     "mdd_pct": 0.0,
-    "standby_days": 7
+    "standby_days": 8
   },
   "benchmark_comparison": {
     "bm_label": "KOSPI 50% + KOSDAQ 50%",
@@ -34,14 +34,14 @@
     "regime_note": "ZERO_VARIANCE_CASH_STANDBY"
   },
   "cryptographic_proof": {
-    "db_sha256": "698a57b3ea0a29b1c6a77aa67850c50cfb1911294dde6d7529ae5669846ff9c8",
+    "db_sha256": "5d90ec3572cfc03fa7db8c21f8f261c6d301c4e352699a896eaf0e9943e9ff25",
     "prev_chain_hash": "GENESIS",
-    "payload_sha256": "",
-    "chain_hash": "",
-    "chain_verified": false,
-    "tsa_status": "PENDING_RETRY",
-    "tsa_file": "",
-    "notarization_file": "notarization_2026-12-18.json"
+    "payload_sha256": "591b712f23a3485c509d8ea5b136c617ddcb9dcd2aec45fd5ddb63f6d9f275c1",
+    "chain_hash": "284781ab6d4559a34a901b09060396413c8f788a8f4e33c4e780b15cbf805d85",
+    "chain_verified": true,
+    "tsa_status": "SIGNED",
+    "tsa_file": "notarization_2026-12-21.tsr",
+    "notarization_file": "notarization_2026-12-21.json"
   },
   "slippage_audit": {
     "configured_mode": "dormant",
@@ -59,6 +59,14 @@
       "cash_ratio_pct": 100.0,
       "daily_return_pct": 0.006,
       "cum_return_pct": 0.0454,
+      "mdd_pct": 0.0
+    },
+    {
+      "date_kst": "2026-12-21",
+      "total_equity_krw": 500259649,
+      "cash_ratio_pct": 100.0,
+      "daily_return_pct": 0.006,
+      "cum_return_pct": 0.0519,
       "mdd_pct": 0.0
     }
   ],
