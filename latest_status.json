@@ -1,0 +1,13 @@
+{
+  "date_kst": "2026-12-18",
+  "model_version": "v12.2_fix",
+  "total_equity_krw": 500227185,
+  "cash_krw": 500227185,
+  "cash_ratio_pct": 100.0,
+  "daily_return_pct": 0.006,
+  "cum_return_pct": 0.0454,
+  "mdd_pct": 0.0,
+  "standby_days": 7,
+  "db_sha256": "698a57b3ea0a29b1c6a77aa67850c50cfb1911294dde6d7529ae5669846ff9c8",
+  "notarized_at_utc": "2026-12-21T00:55:10Z"
+}
