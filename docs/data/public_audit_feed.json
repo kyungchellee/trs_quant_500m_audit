@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-21T11:55:14Z",
+  "generated_at_utc": "2026-12-21T14:05:15Z",
   "experiment": {
     "start_date_kst": "2026-12-09",
     "latest_date_kst": "2026-12-21",
@@ -27,8 +27,8 @@
   },
   "benchmark_comparison": {
     "bm_label": "KOSPI 50% + KOSDAQ 50%",
-    "bm_blend_return_pct": 0.2613,
-    "active_return_pct": -0.2159,
+    "bm_blend_return_pct": 2.4461,
+    "active_return_pct": -2.3942,
     "bm_mdd_pct": -4.4444,
     "sample_status": "INSUFFICIENT_SAMPLE (N<20)",
     "regime_note": "ZERO_VARIANCE_CASH_STANDBY"
