@@ -1,0 +1,74 @@
+{
+  "generated_at_utc": "2026-12-21T11:44:43Z",
+  "experiment": {
+    "start_date_kst": "2026-12-09",
+    "latest_date_kst": "2026-12-18",
+    "day_number": 10,
+    "target_days": 730,
+    "notarization_count": 1,
+    "observed_trading_days": 1,
+    "initial_capital_krw": 500000000
+  },
+  "identity_theses": [
+    "① 개별 종목 추천·내일 시황 예측 0건",
+    "② 인간이 추격매수·투매하는 장세에서 감정 0% 알고리즘의 현금 비중 및 MDD 통제 규율 730일 전향적 사후 검증",
+    "③ SHA-256 해시 체인 + RFC 3161 공인 타임스탬프로 사후 수익률 조작 원천 봉쇄"
+  ],
+  "latest": {
+    "date_kst": "2026-12-18",
+    "model_version": "v12.2_fix",
+    "total_equity_krw": 500227185,
+    "cash_krw": 500227185,
+    "cash_ratio_pct": 100.0,
+    "daily_return_pct": 0.006,
+    "cum_return_pct": 0.0454,
+    "mdd_pct": 0.0,
+    "standby_days": 7
+  },
+  "benchmark_comparison": {
+    "bm_label": "KOSPI 50% + KOSDAQ 50%",
+    "bm_blend_return_pct": 0.2613,
+    "active_return_pct": -0.2159,
+    "bm_mdd_pct": -4.4444,
+    "sample_status": "INSUFFICIENT_SAMPLE (N<20)",
+    "regime_note": "ZERO_VARIANCE_CASH_STANDBY"
+  },
+  "cryptographic_proof": {
+    "db_sha256": "698a57b3ea0a29b1c6a77aa67850c50cfb1911294dde6d7529ae5669846ff9c8",
+    "prev_chain_hash": "GENESIS",
+    "payload_sha256": "",
+    "chain_hash": "",
+    "chain_verified": false,
+    "tsa_status": "PENDING_RETRY",
+    "tsa_file": "",
+    "notarization_file": "notarization_2026-12-18.json"
+  },
+  "slippage_audit": {
+    "configured_mode": "dormant",
+    "effective_state": "DORMANT_READY",
+    "target_period": "2027-H2",
+    "total_audited": 0,
+    "matched_count": 0,
+    "mean_shortfall_bps": null,
+    "median_shortfall_bps": null
+  },
+  "series": [
+    {
+      "date_kst": "2026-12-18",
+      "total_equity_krw": 500227185,
+      "cash_ratio_pct": 100.0,
+      "daily_return_pct": 0.006,
+      "cum_return_pct": 0.0454,
+      "mdd_pct": 0.0
+    }
+  ],
+  "channels": {
+    "instagram_broadcast_url": null,
+    "telegram_archive_url": null
+  },
+  "legal_notices": [
+    "① 본 보드는 정식 금융투자업자가 아닌 AI 알고리즘 전향적 모의투자의 사후 공증 기록입니다.",
+    "② 개별 종목 추천·자금 운용·1:1 투자 상담 및 양방향 리딩을 일절 제공하지 않습니다.",
+    "③ 모의투자 및 과거 성과는 미래 수익을 보장하지 않으며, 원금 손실 책임은 투자자 본인에게 있습니다."
+  ]
+}
