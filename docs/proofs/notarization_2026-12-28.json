@@ -1,0 +1,16 @@
+{
+  "date_kst": "2026-12-28",
+  "model_version": "v12.2_fix",
+  "total_equity_krw": 500357053,
+  "cash_krw": 500357053,
+  "cash_ratio_pct": 100.0,
+  "daily_return_pct": 0.006,
+  "cum_return_pct": 0.0714,
+  "mdd_pct": 0.0,
+  "standby_days": 11,
+  "db_sha256": "d773f3296b4bbb37511b403559fde38addf695e40b9f58a7632f799fd1733dd8",
+  "notarized_at_utc": "2026-12-28T08:43:01Z",
+  "prev_chain_hash": "bb492abe90e3994978730476736f5e4f99ed6d3a076232ac83ad53a9994a37ed",
+  "payload_sha256": "d1c93645f43c0cc52ac2dbee561bb8c56b4855851e2ff62ec4fdc6b055110fe2",
+  "chain_hash": "94fbcf6ccaaf30970238e3b99d6e3826ce735b07cca748129220891521b61b89"
+}
